@@ -1,0 +1,6 @@
+{
+  "name": "Geiger Counter",
+  "description": "Stalker-style Geiger counter with real-time GPS radiation zone reactivity, audio ticks, secret radiation leak easter egg button, and flashing alarm siren with vibration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
